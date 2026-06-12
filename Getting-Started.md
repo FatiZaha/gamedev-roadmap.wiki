@@ -1,4 +1,3 @@
-# Getting Started
 
 This page is for anyone beginning game development for the first time.
 
