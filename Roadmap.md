@@ -1,6 +1,6 @@
 
 
-This page gives an overview of the game development learning journey.
+> This page gives an overview of the game development learning journey.
 
 ## 1. Basics
 
