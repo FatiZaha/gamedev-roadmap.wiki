@@ -1,4 +1,5 @@
-# FAQ
+
+***
 
 ## Do I need advanced math to start?
 No. Basic math is enough at first. You can learn more as needed.
