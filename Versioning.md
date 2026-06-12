@@ -1,6 +1,6 @@
 
 
-This wiki is a living document. As game development tools and best practices change, the content here should be updated to stay useful.
+> This wiki is a living document. As game development tools and best practices change, the content here should be updated to stay useful.
 
 ## Why versioning matters
 
