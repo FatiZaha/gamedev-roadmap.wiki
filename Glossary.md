@@ -1,4 +1,3 @@
-# Glossary
 
 ## Engine
 Software used to build and run games.
