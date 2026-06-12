@@ -1,6 +1,5 @@
-# Contributing
 
-Thanks for improving this wiki.
+> Thanks for improving this wiki.
 
 ## How to contribute
 - Fix unclear explanations
