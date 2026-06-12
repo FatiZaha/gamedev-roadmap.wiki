@@ -1,4 +1,4 @@
-# Learning Path
+
 
 A practical learning path for aspiring game developers.
 
