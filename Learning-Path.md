@@ -1,6 +1,6 @@
 
 
-A practical learning path for aspiring game developers.
+> A practical learning path for aspiring game developers.
 
 ## Stage 1: Programming fundamentals
 Learn:
