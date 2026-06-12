@@ -1,6 +1,5 @@
-# Resources
 
-Useful references and learning sources for game development.
+> Useful references and learning sources for game development.
 
 ## Official documentation
 - Unity Manual
