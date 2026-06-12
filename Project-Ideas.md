@@ -1,6 +1,6 @@
-# Project Ideas
 
-Small projects are one of the fastest ways to improve.
+
+> Small projects are one of the fastest ways to improve.
 
 ## Beginner projects
 - Pong
