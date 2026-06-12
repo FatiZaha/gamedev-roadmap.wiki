@@ -1,4 +1,4 @@
-# Tools
+
 
 A curated list of commonly used tools for game development.
 
