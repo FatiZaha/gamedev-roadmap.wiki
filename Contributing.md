@@ -1,6 +1,5 @@
-# Contributing
 
-Thanks for helping improve the **GameDev Roadmap** wiki.
+> Thanks for helping improve the **GameDev Roadmap** wiki.
 
 This wiki is meant to stay practical, beginner-friendly, and easy to follow. Contributions are welcome as long as they help learners understand game development more clearly.
 
