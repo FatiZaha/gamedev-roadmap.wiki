@@ -1,6 +1,6 @@
 
 
-A curated list of commonly used tools for game development.
+> A curated list of commonly used tools for game development.
 
 ## Game engines
 - Unity
